@@ -1,0 +1,12 @@
+[
+  {
+    "email_id": "E-1",
+    "from": "vendor@acme.example",
+    "text": "Invoice INV-1001 for $1,250.00 due 20 Dec 2026. Services: cloud hosting."
+  },
+  {
+    "email_id": "E-2",
+    "from": "vendor@beta.example",
+    "text": "Invoice INV-1002 for $89.50 due 15 Dec 2026. Services: domain renewal."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "name": "invoice-email-to-sheet",
+  "steps": [
+    {
+      "step": "read_email",
+      "description": "Read invoice email"
+    },
+    {
+      "step": "extract",
+      "description": "Extract invoice number, amount, due date"
+    },
+    {
+      "step": "validate",
+      "description": "Amount > 0 and due date in future"
+    },
+    {
+      "step": "write_row",
+      "description": "Append a row to the spreadsheet"
+    },
+    {
+      "step": "log",
+      "description": "Write a run-log entry and stream it to the data drain"
+    }
+  ],
+  "version": "1.0"
+}
